@@ -1,5 +1,4 @@
 {
-"kingscliff|rain|2026-12-20": "2026-12-20T12:57:30.110091+00:00",
 "stanthorpe|hail|2026-12-22": "2026-12-21T05:58:29.986305+00:00",
 "adelaide|wind|2026-12-22": "2026-12-21T22:09:49.025340+00:00",
 "canberra|hail|2026-12-23": "2026-12-21T22:09:49.025340+00:00",
@@ -16,5 +15,9 @@
 "launceston|fire|Bushfire Watch & Act - Underwood, Russells Plains Rd, Rocherlea, Ravenswood, Waverley & Drivers Run - Return with caution|Watch and Act": "2026-12-22T17:46:46.655636+00:00",
 "tweed-heads|storm|2026-12-24": "2026-12-23T02:59:38.240460+00:00",
 "kingscliff|storm|2026-12-24": "2026-12-23T02:59:38.240460+00:00",
-"banora-point|storm|2026-12-24": "2026-12-23T02:59:38.240460+00:00"
+"banora-point|storm|2026-12-24": "2026-12-23T02:59:38.240460+00:00",
+"sydney|hail|2026-12-25": "2026-12-23T16:56:33.151589+00:00",
+"newcastle|hail|2026-12-25": "2026-12-23T16:56:33.151589+00:00",
+"newcastle|wind|2026-12-25": "2026-12-23T16:56:33.151589+00:00",
+"townsville|storm|2026-12-24": "2026-12-23T16:56:33.151589+00:00"
 }
